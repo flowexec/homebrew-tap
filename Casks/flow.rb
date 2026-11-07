@@ -3,7 +3,7 @@ cask "flow" do
   name "flow"
   desc ""
   homepage "https://flowexec.io"
-  version "2.4.0"
+  version "2.4.1"
 
   livecheck do
     skip "Auto-generated on release."
@@ -17,22 +17,22 @@ cask "flow" do
   on_macos do
     on_intel do
       url "https://github.com/flowexec/flow/releases/download/v#{version}/flow_v#{version}_darwin_amd64.tar.gz"
-      sha256 "d5df3a8af6d014d9c4218a639a37d336b876dd18d422ea8fb7ed9667a3c843ce"
+      sha256 "614fb1cc11efc68496e9e64ee00e2f0c95f21f5bdf84d5b3e8994c70b4e2a481"
     end
     on_arm do
       url "https://github.com/flowexec/flow/releases/download/v#{version}/flow_v#{version}_darwin_arm64.tar.gz"
-      sha256 "900a9d0f465b8a702b452a0b09eea3747cc51b489f765fa6ec24f8331ec49f11"
+      sha256 "78c2ac46df9ec079e5d788ca54c2c4ce959d37a826aa8e7ad18670d8e9c6cd6d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/flowexec/flow/releases/download/v#{version}/flow_v#{version}_linux_amd64.tar.gz"
-      sha256 "75e7975725a843d33375bee3a3fab22d5f8c6d95cefb058beb56c4b6424599dc"
+      sha256 "09db099a57f900a51e62601166f691ccf850d6f58d4d5125cc5d7489fbc09cb2"
     end
     on_arm do
       url "https://github.com/flowexec/flow/releases/download/v#{version}/flow_v#{version}_linux_arm64.tar.gz"
-      sha256 "d2fcd5b2238052fcb04add1f83c5639a879ec06449b6e49735f2a62fc798da39"
+      sha256 "982fa5bcae1ac3114972052a7416600d7ea106d8ed19cc476e15c4186b6152b1"
     end
   end
 
